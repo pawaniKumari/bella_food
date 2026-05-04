@@ -1,0 +1,46 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Vite
+.vitepress/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# VSCode
+.vscode/
+
+# OS generated files
+Thumbs.db
+desktop.ini
+
+# npm
+package-lock.json
+npm-debug.log*
+
+# Yarn
+yarn.lock
+
+# pnpm
+pnpm-lock.yaml
+pnpm-debug.log*
+
+# Miscellaneous
+.env.local
+.env.development
+.env.production
+.env.test
+.envrc
+.history/
+.cache/
+.parcel-cache/
+.tmp/
+.log/
+.idea/
